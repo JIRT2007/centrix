@@ -35,7 +35,7 @@ case $optionMAIN in
 		"$HOME/centrix/SCRIPTS/SLACKWARE/desktop.sh"	
 		;;
 	    
-		debian|devuan|slackware)
+		debian|devuan|arch)
 	    	mkdir -p $HOME/.config/alacritty
 	    	mkdir -p $HOME/.config/fastfetch
 
