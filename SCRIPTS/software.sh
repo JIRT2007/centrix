@@ -286,7 +286,6 @@ debian|devuan)
 		papirus-icon-theme \
 		keepassxc \
 		fastfetch \
-		alacritty \
 		blueman \
 		tmux \
 		curl \
@@ -437,7 +436,6 @@ arch)
 		xorg-xrandr \
 		keepassxc \
 		fastfetch \
-		alacritty \
 		firefox \
 		blueman \
 		tmux \

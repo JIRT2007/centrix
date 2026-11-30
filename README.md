@@ -7,7 +7,7 @@ El instalador ofrece flexibilidad permitiendo instalar programas varios seleccio
 | Debian GNU/Linux     | COMPATIBLE        |
 | Devuan               | COMPATIBLE        |
 | ArchLinux            | COMPATIBLE        |
-| Slackware Linux      | EN DESARROLLO     |
+| Slackware (x86_64)   | EN DESARROLLO     |
 
 ![Desktop Centrix](DESIGN/desktop.png)
 
