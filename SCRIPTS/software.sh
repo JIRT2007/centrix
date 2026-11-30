@@ -170,7 +170,7 @@ slackware)
 		FUENTE_DTC=$(grep -o 'https[^ ]*' "$HOME/slackbuilds/device-tree-compiler/device-tree-compiler/device-tree-compiler.info" | tail -n 1 | sed 's/"$//')
 		FUENTE_QEMU=$(grep -o 'https[^ ]*' "$HOME/slackbuilds/qemu/qemu/qemu.info" | tail -n 1 | sed 's/"$//')
 		wget -P $HOME/slackbuilds/device-tree-compiler/device-tree-compiler/ $FUENTE_DTC
-		wget -P $HOME/slackbuilds/qemu/qemu/
+		wget -P $HOME/slackbuilds/qemu/qemu/ $FUENTE_QEMU
 
 		chmod +x $HOME/slackbuilds/device-tree-compiler/device-tree-compiler/device-tree-compiler.SlackBuild
 		chmod +x $HOME/slackbuilds/qemu/qemu/qemu.SlackBuild
