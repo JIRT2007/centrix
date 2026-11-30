@@ -1,11 +1,6 @@
 #!/bin/bash
 
-if [ "$(id -u)" -ne 0 ]; then
-    exec sudo "$0" "$@"
-fi
-
 DISTRO=$(. /etc/os-release && echo "$ID") 
-
 case $DISTRO in
 
 #################
@@ -258,6 +253,10 @@ slackware)
 ### DEBIAN/DEVUAN ###
 #####################
 debian|devuan)
+	if [ "$(id -u)" -ne 0 ]; then
+ 	   exec sudo "$0" "$@"
+	fi	
+	
 	mkdir -p $HOME/.config/alacritty
 	mkdir -p $HOME/.config/fastfetch
 	apt update
@@ -413,6 +412,10 @@ debian|devuan)
 ### ARCHLINUX ###
 #################
 arch)
+	if [ "$(id -u)" -ne 0 ]; then
+ 	   exec sudo "$0" "$@"
+	fi
+
 	mkdir -p $HOME/.config/alacritty
 	mkdir -p $HOME/.config/fastfetch
 	pacman -Syu --noconfirm
