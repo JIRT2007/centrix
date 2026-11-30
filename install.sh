@@ -76,7 +76,7 @@ EOF
 	    	sleep 1
 		    echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
 	    	sleep 3
-			reboot
+		    sudo reboot now
 		;;
 
 		slackware)

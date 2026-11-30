@@ -257,8 +257,6 @@ debian|devuan)
  	   exec sudo "$0" "$@"
 	fi	
 	
-	mkdir -p $HOME/.config/alacritty
-	mkdir -p $HOME/.config/fastfetch
 	apt update
 	apt upgrade -y
 
@@ -415,8 +413,6 @@ arch)
  	   exec sudo "$0" "$@"
 	fi
 
-	mkdir -p $HOME/.config/alacritty
-	mkdir -p $HOME/.config/fastfetch
 	pacman -Syu --noconfirm
 
 	# SOFTWARE A BORRAR:
