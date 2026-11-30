@@ -25,25 +25,23 @@ read -p "Enter your order: " optionMAIN
 case $optionMAIN in
 
 	[yY])
-	   
-	    DISTRO=$(. /etc/os-release && echo "$ID")
-	    case $DISTRO in
-	
-		slackware)
-		"$HOME/centrix/SCRIPTS/SLACKWARE/software.sh"
-		"$HOME/centrix/SCRIPTS/SLACKWARE/keybindings.sh"
-		"$HOME/centrix/SCRIPTS/SLACKWARE/desktop.sh"	
-		;;
-	    
-		debian|devuan|arch)
-	    	mkdir -p $HOME/.config/alacritty
-	    	mkdir -p $HOME/.config/fastfetch
+	mkdir -p $HOME/.config/alacritty
+	mkdir -p $HOME/.config/fastfetch
 
-	    	"$HOME/centrix/SCRIPTS/software.sh"
-	    	"$HOME/centrix/SCRIPTS/keybindings.sh"
-	    	"$HOME/centrix/SCRIPTS/desktop.sh"
-	    	;;
-	    esac
+	"$HOME/centrix/SCRIPTS/software.sh"
+	
+	DISTRO=$(. /etc/os-release && echo "$ID")
+		case $DISTRO in
+		arch|debian|devuan)
+			"$HOME/centrix/SCRIPTS/keybindings.sh"
+			"$HOME/centrix/SCRIPTS/desktop.sh"
+		;;
+
+		slackware)
+			"$HOME/centrix/SCRIPTS/slack_keybindings.sh"
+			"$HOME/centrix/SCRIPTS/slack_desktop.sh"
+		;;
+		esac
 
 	    # GIT CONFIGURATION
 		echo ""
