@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # TERMINAL:
-xfconf-query -c xfce4-keyboard-shortcuts -p "/commands/custom/<Alt>q" --create -t string -s "xfce4-alacritty"
+xfconf-query -c xfce4-keyboard-shortcuts -p "/commands/custom/<Alt>q" --create -t string -s "xfce4-terminal"
 
 # ESTRUCTURACIÓN DE VENTANAS:
 for k in KP_Left KP_Right KP_Up KP_Down KP_Home KP_End KP_Page_Up KP_Next; do
