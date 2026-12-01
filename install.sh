@@ -52,7 +52,8 @@ case $optionMAIN in
 	esac
 	
     	"$HOME/centrix/SCRIPTS/software.sh"
-    	"$HOME/centrix/SCRIPTS/keybindings.sh"
+    	"$HOME/centrix/SCRIPTS/optional_software.sh"
+	"$HOME/centrix/SCRIPTS/keybindings.sh"
     	"$HOME/centrix/SCRIPTS/desktop.sh"
     		sleep 1
     		echo "[INSTALLATION COMPLETE]"
