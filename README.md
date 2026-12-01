@@ -1,13 +1,6 @@
 # CENTRIX
-**Centrix** es una colección de scripts de **Bash** desarrollados para personalizar y configurar el entorno de escritorio **Xfce** en sistemas **GNU/Linux**. El proyecto permite automatizar la instalación, limpieza y configuración de programas conforme a las preferencias y criterios definidos por su desarrollador, facilitando así la preparación de un entorno de escritorio personalizado.
+**Centrix** es una colección de scripts de **Bash** desarrollados para personalizar y configurar el entorno de escritorio **Xfce** en sistemas **Slackware GNU/Linux**. El proyecto permite automatizar la instalación, limpieza y configuración de programas conforme a las preferencias y criterios definidos por su desarrollador, facilitando así la preparación de un entorno de escritorio personalizado.
 El instalador ofrece flexibilidad permitiendo instalar programas varios seleccionados por el desarrollador.
-
-| SISTEMAS COMPATIBLES | ESTADO DEL SCRIPT |
-| -------------------- | ----------------- |
-| Debian GNU/Linux     | COMPATIBLE        |
-| Devuan               | COMPATIBLE        |
-| ArchLinux            | COMPATIBLE        |
-| Slackware (x86_64)   | EN DESARROLLO     |
 
 ![Desktop Centrix](DESIGN/desktop.png)
 
@@ -42,7 +35,7 @@ Tampoco se eliminaran los paquetes considerados innecesarios ni se instalara la 
 ### KEYBINDINGS:
 - Whiskermenu: `Super/Windows`
 - Xfce4-Appfinder: `Alt + W` 
-- Emulador de terminal Alacritty: `Alt + Q`
+- Emulador de terminal: `Alt + Q`
 - Cerrar ventanas: `Alt + C`
 - Maximizar ventanas: `Alt + Up`
 - Posicion derecha de ventanas: `Alt + Right`

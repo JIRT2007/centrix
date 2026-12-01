@@ -29,54 +29,37 @@ case $optionMAIN in
 
 	# GIT CONFIGURATION
 	read -p "You want to configure Git? [y/n] " optionGIT
-	    case $optionGIT in
-    	    [yY])
-        	read -p "Git name: " gitNAME
+	case $optionGIT in
+		[yY])	
+		read -p "Git name: " gitNAME
         	read -p "Git email: " gitEMAIL
-			echo "[Wait...]"
+	    		echo "[Wait...]"
     	    		sleep 1
     		git config --global user.name "$gitNAME"
     		git config --global user.email "$gitEMAIL"
             		echo "[Done!]"
             		sleep 1
-    	    ;;
+    		;;
 	
-	   [nN])
-    	   ;;
+		[nN])
+    		;;
 
-    	   *)
-    	   echo "Order not found."
-    	   sleep 1
-    	   ;;
+    		*)
+		echo "Order not found."
+    	   	sleep 1
+	    	;;
+		
 	esac
 	
-	"$HOME/centrix/SCRIPTS/software.sh"
-	
-	DISTRO=$(. /etc/os-release && echo "$ID")
-	case $DISTRO in
-		arch|debian|devuan)
-			"$HOME/centrix/SCRIPTS/keybindings.sh"
-			"$HOME/centrix/SCRIPTS/desktop.sh"
-		sleep 1
-		    echo "[INSTALLATION COMPLETE]"
-	    	sleep 1
-		    echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
-	    	sleep 3
-		    sudo reboot now
-		;;
-
-		slackware)
-			"$HOME/centrix/SCRIPTS/keybindings.sh"
-			"$HOME/centrix/SCRIPTS/desktop.sh"
-		sleep 1
-		    echo "[INSTALLATION COMPLETE]"
-	    	sleep 1
-		    echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
-	    	sleep 3
-		    su -c "/sbin/reboot"
-		;;
-	esac
-
+    	"$HOME/centrix/SCRIPTS/software.sh"
+    	"$HOME/centrix/SCRIPTS/keybindings.sh"
+    	"$HOME/centrix/SCRIPTS/desktop.sh"
+    		sleep 1
+    		echo "[INSTALLATION COMPLETE]"
+    		sleep 1
+		echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
+    		sleep 3
+    	su -c "/sbin/reboot"	
 	;;
 
 	[nN])
@@ -88,4 +71,5 @@ case $optionMAIN in
 	echo "Order not found."
 	sleep 1
 	;;
+
 esac
