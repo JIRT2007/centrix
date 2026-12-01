@@ -10,9 +10,10 @@ La creación del proyecto **Centrix** surge en base a proyectos de la misma indo
 **Centrix** ofrece de misma forma una visión del creador de como deberian ser los sistemas GNU/Linux (Al menos a nivel de personalización).
 
 ### REQUISITOS
-- Un sistema GNU/Linux de los mencionados instalado con el entorno de escritorio **Xfce** predeterminado.
+- Un sistema Slackware GNU/Linux 15.0 instalado con el entorno de escritorio **Xfce** predeterminado.
 - El programa Git instalado, para poder clonar el repositorio desde la plataforma **GitHub**.
 - Conexión a Internet para descargar paquetes.
+- Un equipo con arquitectura x86_64 bits.
 
 ### ADVERTENCIA
 **Centrix** va a instalar y eliminar paquetes del entorno de escritorio **Xfce**, así como modificar la configuración del sistema y el archivo `.bashrc`. 
