@@ -16,12 +16,13 @@ slackpkg remove \
 	links \
 	lynx \
 	nano \
-	htop
+	htop 
 # INSTALAR PROGRAMAS:
 slackpkg install \
 	firefox \
 	blueman \
-	tmux
+	tmux \
+	xdm
 
 slackpkg upgrade mozilla-nss
 

@@ -54,8 +54,8 @@ case $optionMAIN in
     	"$HOME/centrix/SCRIPTS/software.sh"
     	"$HOME/centrix/SCRIPTS/optional_software.sh"
 	"$HOME/centrix/SCRIPTS/keybindings.sh"
-    	"$HOME/centrix/SCRIPTS/desktop.sh"
-    		sleep 1
+	"$HOME/centrix/SCRIPTS/desktop.sh"
+		sleep 1
     		echo "[INSTALLATION COMPLETE]"
     		sleep 1
 		echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"

@@ -1,5 +1,10 @@
 #!/bin/bash
 
+# EJECUCION DE SCRIPT COMO ROOT:
+if [ "$(id -u)" -ne 0 ]; then
+	exec su -c "exec bash $(printf '%q' "$0") $(printf '%q ' "$@")"
+fi
+
 ###########
 ### FPC ###
 ###########
