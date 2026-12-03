@@ -50,17 +50,16 @@ case $optionMAIN in
 	    	;;
 		
 	esac
-	
+
     	"$HOME/centrix/SCRIPTS/software.sh"
-    	"$HOME/centrix/SCRIPTS/optional_software.sh"
 	"$HOME/centrix/SCRIPTS/keybindings.sh"
 	"$HOME/centrix/SCRIPTS/desktop.sh"
-		sleep 1
+	sleep 1
     		echo "[INSTALLATION COMPLETE]"
-    		sleep 1
+    	sleep 1
 		echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
-    		sleep 3
-    	su -c "/sbin/reboot"	
+    	sleep 3
+    		su -c "/sbin/reboot"	
 	;;
 
 	[nN])
