@@ -14,7 +14,6 @@ ColorPalette=rgb(44,45,76);rgb(247,118,142);rgb(185,242,124);rgb(224,175,104);rg
 EOF
 
 cp $HOME/centrix/DESIGN/bashrc $HOME/.bashrc
-cp -r $HOME/centrix/ $HOME/.centrix
 
 # WALLPAPER:
 WALL=$HOME/.centrix/DESIGN/wallpaper.png

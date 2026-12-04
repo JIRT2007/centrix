@@ -146,23 +146,31 @@ read -p "You want to install KVM/Qemu? [y/n] " optionQEMU
 case $optionQEMU in
 	[yY])
 	mkdir -p $HOME/slackbuilds/device-tree-compiler
+	mkdir -p $HOME/slackbuilds/libslirp
 	mkdir -p $HOME/slackbuilds/qemu
 
 	wget -P $HOME/slackbuilds/device-tree-compiler/ https://slackbuilds.org/slackbuilds/15.0/development/device-tree-compiler.tar.gz
+	wget -P $HOME/slackbuilds/libslirp/ https://slackbuilds.org/slackbuilds/15.0/libraries/libslirp.tar.gz
 	wget -P $HOME/slackbuilds/qemu/ https://slackbuilds.org/slackbuilds/15.0/system/qemu.tar.gz
 	tar -xvf $HOME/slackbuilds/device-tree-compiler/device-tree-compiler.tar.gz -C $HOME/slackbuilds/device-tree-compiler/
+	tar -xvf $HOME/slackbuilds/libslirp/libslirp.tar.gz -C $HOME/slackbuilds/libslirp/
 	tar -xvf $HOME/slackbuilds/qemu/qemu.tar.gz -C $HOME/slackbuilds/qemu/
 
 	FUENTE_DTC=$(grep -o 'https[^ ]*' "$HOME/slackbuilds/device-tree-compiler/device-tree-compiler/device-tree-compiler.info" | tail -n 1 | sed 's/"$//')
+	FUENTE_LIBSLIRP=$(grep -o 'https[^ ]*' "$HOME/slackbuilds/libslirp/libslirp/libslirp.info" | tail -n 1 | sed 's/"$//')
 	FUENTE_QEMU=$(grep -o 'https[^ ]*' "$HOME/slackbuilds/qemu/qemu/qemu.info" | tail -n 1 | sed 's/"$//')
 	wget -P $HOME/slackbuilds/device-tree-compiler/device-tree-compiler/ $FUENTE_DTC
+	wget -P $HOME/slackbuilds/libslirp/libslirp/ $FUENTE_LIBSLIRP
 	wget -P $HOME/slackbuilds/qemu/qemu/ $FUENTE_QEMU
 
 	chmod +x $HOME/slackbuilds/device-tree-compiler/device-tree-compiler/device-tree-compiler.SlackBuild
+	chmod +x $HOME/slackbuilds/libslirp/libslirp/libslirp.SlackBuild
 	chmod +x $HOME/slackbuilds/qemu/qemu/qemu.SlackBuild
 	bash $HOME/slackbuilds/device-tree-compiler/device-tree-compiler/device-tree-compiler.SlackBuild
 	installpkg /tmp/device-tree-compiler-*
-	bash $HOME/slackbuilds/qemu/qemu/qemu.SlackBuild
+	bash $HOME/slackbuilds/libslirp/libslirp/libslirp.SlackBuild
+	installpkg /tmp/libslirp-*
+	SLIRP=yes bash $HOME/slackbuilds/qemu/qemu/qemu.SlackBuild
 	installpkg /tmp/qemu-*
 	;;
 
@@ -175,8 +183,6 @@ case $optionQEMU in
 	;;
 esac
 }
-
-
 
 # FPC
 freepascal(){
@@ -225,7 +231,6 @@ cat << "EOF"
 | [5] KeePassXC                    |
 | [6] Btop                         |
 *----------------------------------*
-| [u] Update Slackbuilds           |
 | [q] EXIT                         |
 *----------------------------------*  
 EOF
@@ -237,10 +242,6 @@ EOF
 		4) obsidian ;;
 		5) keepassxc ;;
 		6) btop ;;
-
-		u)
-		echo "This option is under development."
-		;;
 
 		q)
 		clear

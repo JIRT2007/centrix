@@ -25,11 +25,16 @@ git clone https://github.com/JIRT2007/centrix.git
 ./centrix/install.sh
 ```
 El instalador de **Centrix** es muy intuitivo y ofrece una limpieza e instalación de programas. De mismo modo al finalizar el instalador se brinda la opción de configurar las credenciales locales de **Git**.
-El mismo repositorio del proyecto incluye un script para la instalación y actualización de los Slackbuilds seleccionados como opcionales por el desarrollador del proyecto, el mismo se utiliza de la siguiente forma:
+El mismo repositorio del proyecto incluye un script para la instalación de Slackbuilds seleccionados como opcionales por el desarrollador del proyecto, el mismo se utiliza de la siguiente forma:
 ```
-./centrix/SCRIPTS/centrix_slackbuilds.sh
+./centrix/SCRIPTS/install_slackbuilds.sh
 ```
- 
+Y un script para actualizar los mismos Slackbuilds:
+```
+./centrix/SCRIPTS/update_slackbuilds.sh
+```
+Los Slackbuilds que el script actualiza son los seleccionados por el proyecto.
+Todo el contenido del proyecto se encuentra respaldado en `$HOME/.centrix` al realizar la primera ejecución del script de instalación.
 
 ### KEYBINDINGS:
 - Whiskermenu: `Super/Windows`

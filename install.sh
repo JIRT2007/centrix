@@ -26,6 +26,7 @@ case $optionMAIN in
 
 	[yY])
 	mkdir -p $HOME/.config/xfce4/terminal
+	cp -r $HOME/centrix/ $HOME/.centrix
 
 	# GIT CONFIGURATION
 	read -p "You want to configure Git? [y/n] " optionGIT
