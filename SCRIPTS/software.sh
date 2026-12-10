@@ -29,6 +29,8 @@ sudo apt install -y \
 	xfce4-whiskermenu-plugin \
 	fonts-jetbrains-mono \
 	papirus-icon-theme \
+	gnome-themes-extra \
+	adwaita-icon-theme \
 	firefox-esr \
 	fastfetch \
 	keepassxc \
