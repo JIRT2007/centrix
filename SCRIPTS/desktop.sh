@@ -1,19 +1,9 @@
 #!/bin/bash
 
-cat > ~/.config/xfce4/terminal/terminalrc << 'EOF'
-[Configuration]
-FontName=JetBrainsMono Nerd Font 12
-MiscDefaultGeometry=90x25
-MiscMenubarDefault=FALSE
-ScrollingBar=TERMINAL_SCROLLBAR_NONE
-TitleInitial=Terminal
-TitleMode=TERMINAL_TITLE_HIDE
-ColorBackground=#131313131a1a
-ColorForeground=#a9a9b1b1d6d6
-ColorPalette=rgb(44,45,76);rgb(247,118,142);rgb(185,242,124);rgb(224,175,104);rgb(122,162,247);rgb(187,154,247);rgb(13,185,215);rgb(169,177,214);rgb(44,45,76);rgb(247,118,142);rgb(185,242,124);rgb(224,175,104);rgb(122,162,247);rgb(187,154,247);rgb(13,185,215);rgb(169,177,214)
-EOF
+mkdir -p $HOME/.config/alacritty
 
 cp $HOME/centrix/DESIGN/bashrc $HOME/.bashrc
+cp $HOME/centrix/DESIGN/alacritty.toml $HOME/.config/alacritty/alacritty.toml
 
 # WALLPAPER:
 WALL=$HOME/.centrix/DESIGN/wallpaper.png
@@ -27,18 +17,18 @@ done
 xfconf-query -c xfwm4 -p /general/scroll_workspaces -s false
 	
 # TIPOGRAFIAS:
-xfconf-query -c xsettings -p /Gtk/FontName -s "JetBrainsMono Nerd Font 10"
+xfconf-query -c xsettings -p /Gtk/FontName -s "JetBrains Mono 10"
 	
 # APLICAR PAQUETE DE ICONOS:
 xfconf-query -c xsettings -p /Net/IconThemeName -s "Papirus"
-xfconf-query -c xsettings -p /Net/ThemeName -s "Greybird-dark"
+xfconf-query -c xsettings -p /Net/ThemeName -s "Adwaita-dark"
 	
 # NO ICONOS EN ESCRITORIO:
 xfconf-query -c xfce4-desktop -p /desktop-icons/style -t int -s 0 --create
 	
 # COMPOSICION  DE VENTANAS:
 xfconf-query -c xfwm4 -p /general/theme -s "Adwaita"
-xfconf-query -c xfwm4 -p /general/title_font -s "JetBrainsMono Nerd Font Bold 10"
+xfconf-query -c xfwm4 -p /general/title_font -s "JetBrains Mono Bold 10"
 xfconf-query -c xfwm4 -p /general/title_alignment --create -t string -s "left"
 xfconf-query -c xfwm4 -p /general/button_layout -s "|HMC"
 xfconf-query -c xfwm4 -p /general/tile_on_move
@@ -96,8 +86,8 @@ xfconf-query -c xfwm4 -p /general/workspace_names -a -t string -s "1" -t string 
 
 # CONFIGURAR RELOJ DEL PANEL:
 xfconf-query -c xfce4-panel -p /plugins/plugin-12/digital-layout --create -t uint -s 3
-xfconf-query -c xfce4-panel -p /plugins/plugin-12/digital-time-font --create -t string -s "JetBrainsMono Nerd Font 11"
-xfconf-query -c xfce4-panel -p /plugins/plugin-12/digital-date-font --create -t string -s "JetBrainsMono Nerd Font 11"
+xfconf-query -c xfce4-panel -p /plugins/plugin-12/digital-time-font --create -t string -s "JetBrains Mono 11"
+xfconf-query -c xfce4-panel -p /plugins/plugin-12/digital-date-font --create -t string -s "JetBrains Mono 11"
 
 # CREAR ELEMENTOS DEL PANEL:
 xfconf-query -c xfce4-panel -p /panels/panel-1/plugin-ids --create --force-array \

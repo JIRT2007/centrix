@@ -60,7 +60,7 @@ case $optionMAIN in
     	sleep 1
 		echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
     	sleep 3
-    		su -c "/sbin/reboot"	
+    		sudo systemctl reboot
 	;;
 
 	[nN])
