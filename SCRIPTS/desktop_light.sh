@@ -41,7 +41,8 @@ xfconf-query -c xfce4-panel -p /panels/panel-1/position-locked -t bool -s true
 xfconf-query -c xfce4-panel -p /panels/panel-1/size -t int -s 30
 xfconf-query -c xfce4-panel -p /panels/panel-1/length -t uint -s 100
 xfconf-query -c xfce4-panel -p /panels/panel-1/icon-size -t uint -s 20
-xfconf-query -c xfce4-panel -p /panels/panel-1/background-style --create -t int -s 0
+xfconf-query -c xfce4-panel -p /panels/panel-1/background-style --create -t int -s 1
+xfconf-query -c xfce4-panel -p /panels/panel-1/background-rgba --create -t double -s 0.96471 -t double -s 0.96078 -t double -s 0.95686 -t double -s 1.0
 
 # ASIGNAR ELEMENTOS AL PANEL:
 xfconf-query -c xfce4-panel -p /plugins/plugin-1 --create -t string -s whiskermenu
