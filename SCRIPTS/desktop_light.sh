@@ -18,7 +18,7 @@ xfconf-query -c xfwm4 -p /general/scroll_workspaces -s false
 	
 # TIPOGRAFIAS:
 xfconf-query -c xsettings -p /Gtk/FontName -s "JetBrains Mono 10"
-	
+
 # APLICAR PAQUETE DE ICONOS:
 xfconf-query -c xsettings -p /Net/IconThemeName -s "Papirus"
 xfconf-query -c xsettings -p /Net/ThemeName -s "Adwaita"

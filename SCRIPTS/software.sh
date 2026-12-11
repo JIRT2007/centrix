@@ -26,8 +26,10 @@ sudo apt autoremove -y
 # INSTALAR PROGRAMAS:
 
 sudo apt install -y \
+	xfce4-power-manager-plugins \
 	xfce4-whiskermenu-plugin \
 	fonts-jetbrains-mono \
+	xfce4-power-manager \
 	papirus-icon-theme \
 	gnome-themes-extra \
 	adwaita-icon-theme \

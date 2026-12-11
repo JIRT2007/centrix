@@ -27,7 +27,7 @@ xfconf-query -c xsettings -p /Net/ThemeName -s "Adwaita-dark"
 xfconf-query -c xfce4-desktop -p /desktop-icons/style -t int -s 0 --create
 	
 # COMPOSICION  DE VENTANAS:
-xfconf-query -c xfwm4 -p /general/theme -s "Adwaita"
+xfconf-query -c xfwm4 -p /general/theme -s "Adwaita-dark"
 xfconf-query -c xfwm4 -p /general/title_font -s "JetBrains Mono Bold 10"
 xfconf-query -c xfwm4 -p /general/title_alignment --create -t string -s "left"
 xfconf-query -c xfwm4 -p /general/button_layout -s "|HMC"

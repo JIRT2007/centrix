@@ -58,6 +58,7 @@ case $optionMAIN in
 		echo ""
 		read -p "You want to set a light or dark style? [1- Light/ 2- Dark]: " optionSTYLE
 		case $optionSTYLE in
+			
 			1) 
 			cp -r $HOME/centrix/ $HOME/.centrix
 			"$HOME/centrix/SCRIPTS/desktop_light.sh" 
