@@ -21,11 +21,11 @@ xfconf-query -c xsettings -p /Gtk/FontName -s "JetBrains Mono 10"
 
 # APLICAR PAQUETE DE ICONOS:
 xfconf-query -c xsettings -p /Net/IconThemeName -s "Papirus"
-xfconf-query -c xsettings -p /Net/ThemeName -s "Adwaita"
-	
+xfconf-query -c xsettings -p /Net/ThemeName --create -t string -s "Adwaita"
+
 # NO ICONOS EN ESCRITORIO:
 xfconf-query -c xfce4-desktop -p /desktop-icons/style -t int -s 0 --create
-	
+
 # COMPOSICION  DE VENTANAS:
 xfconf-query -c xfwm4 -p /general/theme -s "Adwaita"
 xfconf-query -c xfwm4 -p /general/title_font -s "JetBrains Mono Bold 10"
@@ -41,8 +41,8 @@ xfconf-query -c xfce4-panel -p /panels/panel-1/position-locked -t bool -s true
 xfconf-query -c xfce4-panel -p /panels/panel-1/size -t int -s 30
 xfconf-query -c xfce4-panel -p /panels/panel-1/length -t uint -s 100
 xfconf-query -c xfce4-panel -p /panels/panel-1/icon-size -t uint -s 20
-xfconf-query -c xfce4-panel -p /panels/panel-1/background-style --create -t int -s 1
-xfconf-query -c xfce4-panel -p /panels/panel-1/background-rgba --create -t double -s 0.96471 -t double -s 0.96078 -t double -s 0.95686 -t double -s 1.0
+xfconf-query -c xfce4-panel -p /panels/panel-1/background-style --create -t int -s 0
+xfconf-query -c xfce4-panel -p /panels/dark-mode --create -t bool -s false
 
 # ASIGNAR ELEMENTOS AL PANEL:
 xfconf-query -c xfce4-panel -p /plugins/plugin-1 --create -t string -s whiskermenu
