@@ -1,0 +1,60 @@
+[general]
+live_config_reload = true
+
+[window]
+dimensions = { columns = 100, lines = 25 }
+padding = { x = 15, y = 15 }
+opacity = 1.0
+
+decorations = "Full"
+title = "Alacritty"
+decorations_theme_variant = "Dark"
+
+[scrolling]
+history = 1000
+
+[cursor]
+style = { shape = "Block", blinking = "Always" }
+
+[font]
+size = 12.0
+normal = { family = "JetBrains Mono", style = "Regular" }
+bold = { style = "Bold" }
+italic = { style = "Italic" }
+bold_italic = { style = "Bold Italic" }
+
+[font.offset]
+x = -1
+y = -2
+
+[colors]
+	[colors.primary] 
+	foreground = "#cdd6f4"
+	background = "#181825"
+
+	[colors.selection]
+	text = "CellForeground"
+	background = "#cdd6f4" 
+
+#########################
+### TOKYO NIGHT THEME ###
+#########################
+	[colors.normal]
+	black 	= "#11111b"
+	red 	= "#f38ba8"
+	green 	= "#a6e3a1"
+	yellow 	= "#f9e2af"
+	blue 	= "#89b4fa"
+	magenta	= "#cba6f7"
+	cyan 	= "#89dceb"
+	white 	= "#bac2de"
+	[colors.bright]
+	black 	= "#11111b"
+	red 	= "#f38ba8"
+	green 	= "#a6e3a1"
+	yellow 	= "#f9e2af"
+	blue 	= "#89b4fa"
+	magenta	= "#cba6f7"
+	cyan 	= "#89dceb"
+	white 	= "#bac2de"
+	

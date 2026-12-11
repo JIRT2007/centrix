@@ -38,7 +38,7 @@ case $optionMAIN in
     	    		sleep 1
     		git config --global user.name "$gitNAME"
     		git config --global user.email "$gitEMAIL"
-            		echo "[Done!]"
+			echo "[Done!]"
             		sleep 1
     		;;
 	
@@ -47,20 +47,38 @@ case $optionMAIN in
 
     		*)
 		echo "Order not found."
-    	   	sleep 1
-	    	;;
+		sleep 1 
+		;;
 		
 	esac
 
+	# CONSTRUCCIÓN DE LA CONFIGURACION DE CENTRIX:
     	"$HOME/centrix/SCRIPTS/software.sh"
 	"$HOME/centrix/SCRIPTS/keybindings.sh"
-	"$HOME/centrix/SCRIPTS/desktop.sh"
-	sleep 1
-    		echo "[INSTALLATION COMPLETE]"
-    	sleep 1
-		echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
-    	sleep 3
-    		sudo systemctl reboot
+
+	while true; do
+		read -p "You want to set a light or dark style? [1- Light/ 2- Dark]: " optionSTYLE
+		case $optionSTYLE in
+			1) 
+			"$HOME/centrix/SCRIPTS/desktop_light.sh" 
+			break
+			;;
+		
+			2) 
+			"$HOME/centrix/SCRIPTS/desktop_dark.sh" 
+			break
+			;;
+		
+			*) 
+			echo "Order not found."	
+			sleep 1
+			;;
+		esac
+	done
+
+	sleep 1 && echo "[INSTALLATION COMPLETE]"
+    	sleep 1 && echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
+    	sleep 3 && sudo systemctl reboot
 	;;
 
 	[nN])

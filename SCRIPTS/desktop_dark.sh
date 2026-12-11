@@ -3,10 +3,10 @@
 mkdir -p $HOME/.config/alacritty
 
 cp $HOME/centrix/DESIGN/bashrc $HOME/.bashrc
-cp $HOME/centrix/DESIGN/alacritty.toml $HOME/.config/alacritty/alacritty.toml
+cp $HOME/centrix/DESIGN/alacritty_dark.toml $HOME/.config/alacritty/alacritty.toml
 
 # WALLPAPER:
-WALL=$HOME/.centrix/DESIGN/wallpaper.png
+WALL=$HOME/.centrix/DESIGN/wallpaper_dark.png
 for mon in $(xrandr --query | awk '/ connected/{print $1}'); do
 	for ws in 0 1 2 3; do
 		xfconf-query -c xfce4-desktop -n -t string -p "/backdrop/screen0/monitor${mon}/workspace${ws}/last-image" -s "$WALL"
