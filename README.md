@@ -25,12 +25,6 @@ git clone https://github.com/JIRT2007/centrix.git
 ```
 El instalador de **Centrix** es muy intuitivo y ofrece una limpieza e instalación de programas. De mismo modo al finalizar el instalador se brinda la opción de configurar las credenciales locales de **Git**.
 
-### SELECTOR DE TEMAS:
-Se brinda un script sencillo de Bash para modificar el tema del entorno Xfce.
-```
-./$HOME/.centrix/SCRIPTS/themes.sh
-```
-
 ### KEYBINDINGS:
 - Whiskermenu: `Super/Windows`
 - Xfce4-Appfinder: `Alt + W` 

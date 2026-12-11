@@ -25,8 +25,6 @@ read -p "Enter your order: " optionMAIN
 case $optionMAIN in
 
 	[yY])
-	mkdir -p $HOME/.config/xfce4/terminal
-	cp -r $HOME/centrix/ $HOME/.centrix
 
 	# GIT CONFIGURATION
 	read -p "You want to configure Git? [y/n] " optionGIT
@@ -57,14 +55,17 @@ case $optionMAIN in
 	"$HOME/centrix/SCRIPTS/keybindings.sh"
 
 	while true; do
+		echo ""
 		read -p "You want to set a light or dark style? [1- Light/ 2- Dark]: " optionSTYLE
 		case $optionSTYLE in
 			1) 
+			cp -r $HOME/centrix/ $HOME/.centrix
 			"$HOME/centrix/SCRIPTS/desktop_light.sh" 
 			break
 			;;
 		
 			2) 
+			cp -r $HOME/centrix/ $HOME/.centrix
 			"$HOME/centrix/SCRIPTS/desktop_dark.sh" 
 			break
 			;;
