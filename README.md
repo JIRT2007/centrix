@@ -4,8 +4,6 @@ El instalador ofrece flexibilidad permitiendo instalar programas varios seleccio
 
 ![Desktop Centrix](DESIGN/desktop.png)
 
-![Desktop Centrix](DESIGN/desktop2.png)
-
 ### INSPIRACIÓN
 La creación del proyecto **Centrix** surge en base a proyectos de la misma indole, proyectos personales donde los/as respectivos/as creadores/as brindan un sistema operativo con base GNU/Linux a la comunidad en base a sus preferencias y como ellos ven el sistema operativo ideal (Sin animos de ofender).
 
@@ -28,7 +26,6 @@ git clone https://github.com/JIRT2007/centrix.git
 El instalador de **Centrix** es muy intuitivo y ofrece una limpieza e instalación de programas. De mismo modo al finalizar el instalador se brinda la opción de configurar las credenciales locales de **Git**.
 
 ### KEYBINDINGS:
-- Whiskermenu: `Super/Windows`
 - Xfce4-Appfinder: `Alt + W` 
 - Emulador de terminal: `Alt + Q`
 - Cerrar ventanas: `Alt + C`
