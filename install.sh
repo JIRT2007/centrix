@@ -55,7 +55,30 @@ case $optionMAIN in
 	
 	"$HOME/centrix/SCRIPTS/software.sh"
 	"$HOME/centrix/SCRIPTS/keybindings.sh"
-	"$HOME/centrix/SCRIPTS/desktop.sh"	
+
+	while true; do
+	echo ""
+	read -p "You want to set a light or dark style? [1- Light/ 2- Dark]: " optionSTYLE
+		case $optionSTYLE in
+
+			1)
+			cp -r $HOME/centrix/ $HOME/.centrix
+			"$HOME/centrix/SCRIPTS/desktop_light.sh"
+			break
+			;;
+
+			2)
+			cp -r $HOME/centrix/ $HOME/.centrix
+			"$HOME/centrix/SCRIPTS/desktop_dark.sh"
+			break
+			;;
+
+			*)
+			echo "Order not found."
+			sleep 1
+			;;
+		esac
+	done
 
 	sleep 1 && echo "[INSTALLATION COMPLETE]"
     	sleep 1 && echo "[THE SYSTEM WILL BE RESTART IN 3 SECONDS]"
