@@ -27,7 +27,7 @@ sudo apt autoremove -y
 
 sudo apt install -y \
 	xfce4-power-manager-plugins \
-	xfce4-whiskermenu-plugin \
+	xfce4-systemload-plugin \
 	fonts-jetbrains-mono \
 	xfce4-power-manager \
 	papirus-icon-theme \

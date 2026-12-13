@@ -24,9 +24,15 @@
         <value type="int" value="29"/>
         <value type="int" value="49"/>
         <value type="int" value="48"/>
+        <value type="int" value="7"/>
+        <value type="int" value="4"/>
+        <value type="int" value="8"/>
+        <value type="int" value="9"/>
         <value type="int" value="22"/>
         <value type="int" value="24"/>
         <value type="int" value="23"/>
+        <value type="int" value="1"/>
+        <value type="int" value="3"/>
         <value type="int" value="44"/>
       </property>
     </property>
@@ -60,7 +66,7 @@
       <property name="style" type="uint" value="0"/>
     </property>
     <property name="plugin-44" type="string" value="actions">
-      <property name="button-title" type="uint" value="3"/>
+      <property name="button-title" type="uint" value="0"/>
       <property name="appearance" type="uint" value="0"/>
       <property name="items" type="array">
         <value type="string" value="-lock-screen"/>
@@ -72,26 +78,49 @@
         <value type="string" value="-separator"/>
         <value type="string" value="+restart"/>
         <value type="string" value="+shutdown"/>
-        <value type="string" value="+separator"/>
+        <value type="string" value="-separator"/>
         <value type="string" value="-logout"/>
         <value type="string" value="-logout-dialog"/>
       </property>
-      <property name="custom-title" type="string" value="CENTRIX"/>
     </property>
     <property name="plugin-48" type="string" value="systray">
       <property name="known-items" type="array">
         <value type="string" value="blueman"/>
       </property>
-      <property name="hidden-items" type="array">
-      </property>
-      <property name="hide-new-items" type="bool" value="false"/>
-      <property name="icon-size" type="int" value="22"/>
-      <property name="menu-is-primary" type="bool" value="false"/>
-      <property name="symbolic-icons" type="bool" value="false"/>
-      <property name="square-icons" type="bool" value="false"/>
-      <property name="single-row" type="bool" value="false"/>
     </property>
     <property name="plugin-49" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-1" type="string" value="systemload">
+      <property name="swap" type="empty">
+        <property name="enabled" type="bool" value="false"/>
+      </property>
+      <property name="network" type="empty">
+        <property name="enabled" type="bool" value="false"/>
+      </property>
+      <property name="uptime" type="empty">
+        <property name="enabled" type="bool" value="false"/>
+      </property>
+      <property name="timeout" type="uint" value="2000"/>
+      <property name="cpu" type="empty">
+        <property name="label" type="string" value="CPU"/>
+      </property>
+      <property name="memory" type="empty">
+        <property name="label" type="string" value="RAM"/>
+      </property>
+      <property name="timeout-seconds" type="uint" value="2"/>
+    </property>
+    <property name="plugin-3" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-4" type="string" value="notification-plugin"/>
+    <property name="plugin-7" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-8" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-9" type="string" value="separator">
       <property name="style" type="uint" value="0"/>
     </property>
   </property>

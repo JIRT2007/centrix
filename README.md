@@ -30,6 +30,7 @@ El instalador de **Centrix** es muy intuitivo y ofrece una limpieza e instalaci√
 ### KEYBINDINGS:
 - Xfce4-Appfinder: `Alt + W` 
 - Emulador de terminal: `Alt + Q`
+- Selecci√≥n de ventanas: `Alt + Tab` 
 - Cerrar ventanas: `Alt + C`
 - Maximizar ventanas: `Alt + Up`
 - Posicion derecha de ventanas: `Alt + Right`
