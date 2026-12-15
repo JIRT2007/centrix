@@ -35,4 +35,4 @@ xfconf-query -c xfwm4 -p /general/button_layout -s "|HMC"
 xfconf-query -c xfwm4 -p /general/tile_on_move
 xfconf-query -c xfwm4 -p /general/click_to_focus -s false
 
-
+xfce4-panel -r
