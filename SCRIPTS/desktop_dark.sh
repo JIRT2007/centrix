@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# cp $HOME/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-panel.xml $HOME/centrix/SCRIPTS/XFCE4_CONFIG/xfce4-panel_dark.xml
+
 mkdir -p $HOME/.config/alacritty
 
 cp $HOME/centrix/DESIGN/bashrc $HOME/.bashrc

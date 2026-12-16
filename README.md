@@ -36,7 +36,6 @@ El instalador de **Centrix** es muy intuitivo y ofrece una limpieza e instalaci�
 - Posicion derecha de ventanas: `Alt + Right`
 - Posicion izquierda de ventanas: `Alt + Left`
 - Moverme entre workspaces: `Alt + N° de workspace` (1 - 4)
-- Mover ventanas a otros workspaces: `Win + N° de workspace` (1 - 4)
 
 ### LICENCIA
 **Centrix** está sujeto a las políticas de uso y distribución establecidas por la **Licencia Pública General v2.0**. Puedes consultar la documentación oficial en el sitio web del proyecto **GNU**: *https://www.gnu.org/licenses/old-licenses/gpl-2.0.html*

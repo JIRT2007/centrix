@@ -17,10 +17,10 @@ xfconf-query -c xfce4-keyboard-shortcuts -n -p '/xfwm4/custom/<Alt>Right' -t str
 xfconf-query -c xfce4-keyboard-shortcuts -n -p '/xfwm4/custom/<Alt>Up'    -t string -s maximize_window_key
 
 # MOVER VENTANAS ENTRE WORKSPACES:
-xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt><Shift>1" -n -t string -s "move_window_workspace_1_key"
-xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt><Shift>2" -n -t string -s "move_window_workspace_2_key"
-xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt><Shift>3" -n -t string -s "move_window_workspace_3_key"
-xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt><Shift>4" -n -t string -s "move_window_workspace_4_key"
+#xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt><Shift>1" -n -t string -s "move_window_workspace_1_key"
+#xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt><Shift>2" -n -t string -s "move_window_workspace_2_key"
+#xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt><Shift>3" -n -t string -s "move_window_workspace_3_key"
+#xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt><Shift>4" -n -t string -s "move_window_workspace_4_key"
 
 # MOVERME ENTRE WORKSPACES:
 xfconf-query -c xfce4-keyboard-shortcuts -p "/xfwm4/custom/<Alt>1" -n -t string -s "workspace_1_key"
