@@ -1,5 +1,6 @@
 #!/bin/bash
 clear
+
 cat << "EOF"
 
     ██████╗███████╗███╗   ██╗████████╗██████╗ ██╗██╗  ██╗
@@ -49,10 +50,9 @@ case $optionMAIN in
 		
 	esac
 
-	# CONSTRUCCIÓN DE LA CONFIGURACION DE CENTRIX:
-    	
+	# CONSTRUCCIÓN DE LA CONFIGURACION DE CENTRIX:	
+
 	cp -r $HOME/centrix $HOME/.centrix
-	
 	"$HOME/centrix/SCRIPTS/software.sh"
 	"$HOME/centrix/SCRIPTS/keybindings.sh"
 

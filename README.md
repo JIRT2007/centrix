@@ -27,6 +27,9 @@ git clone https://github.com/JIRT2007/centrix.git
 ```
 El instalador de **Centrix** es muy intuitivo y ofrece una limpieza e instalación de programas. De mismo modo al finalizar el instalador se brinda la opción de configurar las credenciales locales de **Git**.
 
+### XFCE4-PANEL
+El panel de Xfce personalizado por **Centrix** busca ser extremadamente minimalista pero funcional, el mismo ofrece pocos modulos mas alla de los fundamentales. Algo a notar es que no se brinda un menu para gestionar la energia del equipo (Apagar, Reiniciar, Suspender, etc) para realizar esta gestion se recomienda realizar la combinación de teclas `Alt + C` en el escritorio vacio del entorno. El mismo por obvio puede ser customizado por el usuario para agregar o quitar lo que el mismo considere pero por defecto se ofrece esta configuración.
+
 ### KEYBINDINGS:
 - Xfce4-Appfinder: `Alt + W` 
 - Emulador de terminal: `Alt + Q`
